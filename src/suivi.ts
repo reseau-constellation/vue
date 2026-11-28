@@ -67,7 +67,7 @@ export const suivre = <
 
       fOublier = await fonc({
         ...définis.value,
-        f: (x: U) => (val.value = x),
+        f: (x: U) => {val.value = x},
       });
     } else {
       val.value = undefined as U | V;
