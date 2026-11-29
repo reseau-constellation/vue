@@ -18,8 +18,8 @@ importers:
         specifier: ^2.2.3
         version: 2.2.3
       ennikkai:
-        specifier: ^2.3.7
-        version: 2.3.7
+        specifier: ^3.0.0
+        version: 3.0.0
       nuchabal:
         specifier: ^3.2.7
         version: 3.2.7(@constl/ipa@2.0.3(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.1(@babel/core@7.29.13(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2))
@@ -3577,6 +3577,14 @@ packages:
 
   ennikkai@2.3.7:
     resolution: {integrity: sha512-/W/hm7/fqFRPV9/7RQ4J09eB5Ibn7gGiad2cWhzDeGUfUpobMuQm5I8/8D+LD1cMYnam0FenqBlg0nQWD3no8Q==}
+    peerDependencies:
+      '@lassi-js/kili': ^0.4.1
+    peerDependenciesMeta:
+      '@lassi-js/kili':
+        optional: true
+
+  ennikkai@3.0.0:
+    resolution: {integrity: sha512-A53tRhs2NhyIlc6RpkTTgUcgkehoFgKstowW9is0YKdKO22qoJKw2Shb0D/L4ST9xAfbZmBfYiVpfo3xQWwERA==}
     peerDependencies:
       '@lassi-js/kili': ^0.4.1
     peerDependenciesMeta:
@@ -12995,6 +13003,12 @@ snapshots:
       tapable: 2.3.4
 
   ennikkai@2.3.7:
+    dependencies:
+      deepmerge: 4.3.1
+      events: 3.3.0
+      tiny-typed-emitter: 2.1.0
+
+  ennikkai@3.0.0:
     dependencies:
       deepmerge: 4.3.1
       events: 3.3.0
