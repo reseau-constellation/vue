@@ -26,7 +26,7 @@ importers:
     devDependencies:
       '@constl/interface':
         specifier: ^1.0.5
-        version: 1.1.0
+        version: 1.1.2
       '@constl/ipa':
         specifier: ^2.0.3
         version: 2.0.8(debug@4.4.3(supports-color@10.2.2))(react-native@0.88.1(@babel/core@7.29.13(supports-color@10.2.2))(react@19.3.1)(supports-color@10.2.2))(supports-color@10.2.2)
@@ -547,6 +547,10 @@ packages:
 
   '@constl/interface@1.1.0':
     resolution: {integrity: sha512-p6YwUn8JdoJp8SXEhZ8eUGb1iGzN0nK9T4+F9bTOITMhODwxmBpCORcOejPOTmv/3faWxH2fQYXjMe4TJLSzgA==}
+    engines: {node: '>=20'}
+
+  '@constl/interface@1.1.2':
+    resolution: {integrity: sha512-XE/leQ9kJrR12shryt88L3mDQP4rpm2MSUPhwP0loVqYIhV/wIilpjMwF/1cSM1A5e6C1lZYzb1VK8zeJyWcKQ==}
     engines: {node: '>=20'}
 
   '@constl/ipa@2.0.8':
@@ -8831,6 +8835,10 @@ snapshots:
       - utf-8-validate
 
   '@constl/interface@1.1.0':
+    dependencies:
+      genversion: 3.2.0
+
+  '@constl/interface@1.1.2':
     dependencies:
       genversion: 3.2.0
 
